@@ -83,7 +83,6 @@
 <!--START_SECTION:activity-->
 1. ⭐ Starred [microsoft/WSL](https://github.com/microsoft/WSL) on Nov 3, 2026
 2. ⭐ Starred [microsoft/PowerToys](https://github.com/microsoft/PowerToys) on Nov 3, 2026
-3. 📝 Committed to main in [killerwy/killerwy](https://github.com/killerwy/killerwy/commit/89d703512f8cd6f159c7eb7c56b27c058a06f7e2) on Oct 31, 2026
 <!--END_SECTION:activity-->
 
 <h2 style="border-bottom: none;">📱 Connect With Me</h2>

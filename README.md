@@ -81,8 +81,8 @@
 > New commits & events are on the way! Stay tuned.
 
 <!--START_SECTION:activity-->
-1. ⭐ Starred [microsoft/WSL](https://github.com/microsoft/WSL) on Nov 3, 2026
-2. ⭐ Starred [microsoft/PowerToys](https://github.com/microsoft/PowerToys) on Nov 3, 2026
+1. ⭐ Starred [farion1231/cc-switch](https://github.com/farion1231/cc-switch) on Dec 29, 2026
+2. ⭐ Starred [stablyai/orca](https://github.com/stablyai/orca) on Dec 29, 2026
 <!--END_SECTION:activity-->
 
 <h2 style="border-bottom: none;">📱 Connect With Me</h2>
